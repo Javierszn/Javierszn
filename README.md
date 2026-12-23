@@ -10,10 +10,11 @@ Desarrollador Full-Stack y estudiante de último año de Ingeniería en Sistemas
 
 ## Proyectos en GitHub
 
+- **[RentaFlow](https://github.com/Javierszn/RentaFlow)** — SaaS multi-tenant para arrendamientos comerciales en México con ASP.NET Core (.NET 8, Clean Architecture), SQL Server, Angular 22, rotación de refresh tokens, recibos con QuestPDF, Docker Compose y flujo simulado de CFDI 4.0.
 - **[PaginaCitas_back](https://github.com/Javierszn/PaginaCitas_back)** y **[PaginaCitas_front](https://github.com/Javierszn/PaginaCitas_front)** — Sistema de citas y operación interna para el Registro Civil con ASP.NET Core (.NET 10), SQL Server y Angular 22, con validación de sesión JWT en BD, bloqueo por intentos, rate limiting, comprobantes PDF/QR y Docker ([demo](https://pagina-citas-beige.vercel.app)).
 - **[labmanager-backend](https://github.com/Javierszn/labmanager-backend)** y **[labmanager-front](https://github.com/Javierszn/labmanager-front)** — Plataforma para inventario de laboratorio, préstamos y sanciones con Node.js, Express, MongoDB y Angular 21 ([demo](https://labmanager-front.vercel.app)).
 - **[LiftLog-Pro-Movil](https://github.com/Javierszn/LiftLog-Pro-Movil)** — Aplicación móvil en Flutter y SQLite para planificar rutinas de fuerza, registrar sesiones y dar seguimiento al progreso físico.
-- **[Portafolio](https://github.com/Javierszn/Portafolio)** — Portafolio web bilingüe (ES/EN) construido con Next.js 16, TypeScript y Tailwind CSS.
+- **[Portafolio](https://github.com/Javierszn/Portafolio)** — Portafolio web bilingüe (ES/EN) construido con Next.js 16, TypeScript y Tailwind CSS ([ver en línea](https://portafolio-peach-seven-21.vercel.app)).
 
 ## Certificaciones y reconocimientos
 
@@ -24,5 +25,6 @@ Desarrollador Full-Stack y estudiante de último año de Ingeniería en Sistemas
 
 ## Contacto
 
+- Portafolio: [portafolio-peach-seven-21.vercel.app](https://portafolio-peach-seven-21.vercel.app)
 - LinkedIn: [Javier Eduardo García Rivera](https://www.linkedin.com/in/javier-eduardo-garcia-rivera-991139352)
 - Correo: Javier.gariv@hotmail.com
