@@ -1,12 +1,12 @@
 ﻿# Javier Eduardo García Rivera
 
-Desarrollador Full-Stack y estudiante de último año de Ingeniería en Sistemas Inteligentes (UASLP) en San Luis Potosí, México. Trabajo en aplicaciones web de principio a fin, APIs REST y seguridad defensiva aplicada en producción.
+Ingeniero en Sistemas Inteligentes (UASLP, dic. 2026) y Desarrollador Full-Stack en San Luis Potosí, México. Trabajo en aplicaciones web de principio a fin, APIs REST multi-tenant y seguridad defensiva aplicada en producción.
 
 ## Tecnologías
 
-- **Backend:** .NET Core / ASP.NET Core, Node.js / Express, Python, SQL Server, MongoDB
-- **Frontend y móvil:** Angular, Next.js / React, TypeScript, Flutter
-- **Cloud y entorno:** AWS, Docker, Linux
+- **Backend y arquitectura:** C#, .NET 8 / ASP.NET Core, Entity Framework Core, SignalR, Node.js / Express, Python, Clean Architecture, xUnit
+- **Frontend y móvil:** Angular, Next.js / React, TypeScript, Tailwind CSS, Flutter
+- **Datos, cloud y DevOps:** SQL Server, MongoDB, Docker, GitHub Actions, AWS, Linux
 
 ## Proyectos en GitHub
 
