@@ -1,16 +1,17 @@
 ﻿# Javier Eduardo García Rivera
 
-Intelligent Systems Engineer (UASLP, Dec 2026) and Full-Stack Software Engineer based in San Luis Potosí, Mexico. I build production web platforms, multi-tenant APIs (.NET 8 and Python/FastAPI), applied AI workflows, and defensive security controls.
+Intelligent Systems Engineer (UASLP, Dec 2026) and Full-Stack Software Engineer based in San Luis Potosí, Mexico. I build production web platforms, distributed & multi-tenant backends (.NET 8 and Python/FastAPI), applied AI workflows, and defensive security controls.
 
 ## Tech Stack
 
-- **Backend & Architecture:** Python (FastAPI, Pydantic, SQLAlchemy), C# (.NET 8 / ASP.NET Core, Entity Framework Core, SignalR), Node.js / Express, Clean Architecture
-- **AI & Data:** Gemini API (Vision, Embeddings, OCR), Qdrant (Hybrid RAG), Microsoft SQL Server, SQLite, MongoDB
+- **Backend & Distributed Systems:** C# (.NET 8 / ASP.NET Core, EF Core, SignalR), Python (FastAPI, Pydantic, SQLAlchemy), Node.js / Express, RabbitMQ, Redis, OpenTelemetry, Clean Architecture
+- **AI & Data:** Gemini API (Vision, Embeddings, OCR), Qdrant (Hybrid RAG), PostgreSQL, Microsoft SQL Server, SQLite, MongoDB
 - **Frontend & Mobile:** Angular, Next.js / React, TypeScript, Tailwind CSS, Flutter
-- **Testing, Cloud & DevOps:** pytest, ruff, mypy, xUnit, Vitest, Docker, GitHub Actions, AWS, Windows IIS, Linux
+- **Testing, Cloud & DevOps:** xUnit, pytest, Vitest, ruff, mypy, Docker, GitHub Actions, AWS, Windows IIS, Linux
 
 ## Projects
 
+- **[WebhookRelay](https://github.com/Javierszn/WebhookRelay)** — Distributed multi-tenant webhook delivery platform built with .NET 8 (API + Worker), PostgreSQL Transactional Outbox, RabbitMQ (DLQ), Redis (rate limits, circuit breakers, locks), dual HMAC-SHA256 signatures, SSRF guard, OpenTelemetry, Angular 22, and 3-job CI (including live Postgres/RabbitMQ/Redis integration tests).
 - **[DocuMind](https://github.com/Javierszn/DocuMind)** — Hybrid RAG knowledge assistant (BM25 + Qdrant + Gemini) built with Python/FastAPI and Next.js 16, featuring workspace-scoped JWT RBAC, automatic OCR for scanned PDFs, verifiable citations, and CI (`pytest`, `ruff`, `mypy`, Next.js build).
 - **[ReciboAI](https://github.com/Javierszn/ReciboAI)** — Automated extractor and validator for CFDI 4.0 XML invoices, SPEI transfers, tickets, and PDFs in Python/FastAPI with Gemini Vision, SHA-256 deduplication, Telegram bot integration, persistent webhook retries, strict `mypy`, and 44 `pytest` tests.
 - **[CitaMed](https://github.com/Javierszn/CitaMed)** — Multi-tenant clinic management SaaS built with ASP.NET Core (.NET 8, Clean Architecture), SQL Server, Angular 22, real-time SignalR waiting room, PDF prescriptions, cash register exports, Docker Compose, and CI.
